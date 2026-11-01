@@ -49,3 +49,21 @@
   flex-grow: 1;
 }
 
+/*
+ Hides the content when reduced-motion is requested
+ */
+@media(prefers-reduced-motion) {
+  .motion-only {
+    display: none;
+  }
+}
+
+/*
+ Removes any gap assignments that may be set by other components
+ */
+.no-gap {
+  gap: 0;
+  column-gap: 0;
+  row-gap: 0;
+}
+
