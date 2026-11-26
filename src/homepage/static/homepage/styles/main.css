@@ -33,6 +33,7 @@
 @import url("./components/warning-box.css") layer(components);
 @import url("./components/guestbook-form.css") layer(components);
 @import url("./components/guestbook-table.css") layer(components);
+@import url("./components/box-40c3.css") layer(components);
 
 /* Theming (mostly variables) */
 @import url("./theme.css") layer(theme);

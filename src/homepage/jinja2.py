@@ -40,6 +40,11 @@ EVENTS = [
         datetime(2025, 12, 16),
         datetime(2025, 12, 31),
     ),
+    Event(
+        "40c3",
+        datetime(2026, 12, 14),
+        datetime(2026, 12, 31),
+    )
 ]
 
 

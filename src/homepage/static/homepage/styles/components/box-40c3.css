@@ -1,0 +1,52 @@
+.box-40c3 {
+  /* base color definitions */
+  --color-40c3-0: #75B54B;
+  --color-40c3-1: #13AEA3;
+  --color-40c3-2: #999FCD;
+  --color-40c3-3: #B78FBF;
+  --color-40c3-4: #EB5D9D;
+  --color-40c3-5: #EB6F83;
+  --color-40c3-6: #F28931;
+  --color-40c3-7: #FAB93E;
+  --color-40c3-8: #7EAE83;
+  --color-40c3-9: #3B5831;
+  --color-40c3-10: #B69D93;
+  --color-40c3-11: #584744;
+  --color-40c3-a: #DFEED5;
+  --color-40c3-b: #031202;
+
+  border: 2px solid var(--color-40c3-0);
+  background-color: var(--color-40c3-b);
+  color: var(--color-40c3-a);
+  margin-inline: var(--space-s);
+  padding-bottom: var(--space-xs);
+
+  & > * {
+    padding-left: var(--space-m);
+    padding-right: var(--space-xs);
+  }
+
+  & > h2 {
+    margin-inline: 0;
+    padding-block: var(--space-s);
+    border-bottom: 2px solid var(--color-40c3-0);
+    font-size: var(--font-size-2);
+    font-weight: bold;
+    background-color: var(--color-40c3-0);
+    color: var(--color-40c3-b);
+  }
+
+  mark {
+    background-color: var(--color-40c3-5);
+    color: var(--color-40c3-b);
+    font-weight: bold;
+  }
+
+  a {
+    background-color: var(--color-40c3-0);
+    color: var(--color-40c3-b);
+    &:visited {
+      background-color: var(--color-40c3-0);
+    }
+  }
+}
