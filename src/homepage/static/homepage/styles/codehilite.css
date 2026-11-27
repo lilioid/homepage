@@ -47,7 +47,7 @@
     /* Generic */
 
     .k {
-        color: var(--color-black1);
+        color: var(--color-syntax-var);
     }
 
     /* Keyword */
@@ -65,7 +65,7 @@
     /* Name */
 
     .o {
-        color: var(--color-syntax-var)
+        color: var(--color-syntax-var);
     }
 
     /* Operator */
@@ -84,56 +84,56 @@
 
     .ch {
         /*color: #586e75;*/
-        font-style: italic
+        font-style: italic;
     }
 
     /* Comment.Hashbang */
 
     .cm {
         color: color-mix(in hsl, var(--black1) 100%, black 40%);
-        font-style: italic
+        font-style: italic;
     }
 
     /* Comment.Multiline */
 
     .cp {
         color: color-mix(in hsl, var(--black1) 100%, black 40%);
-        font-style: italic
+        font-style: italic;
     }
 
     /* Comment.Preproc */
 
     .cpf {
         color: color-mix(in hsl, var(--black1) 100%, black 40%);
-        font-style: italic
+        font-style: italic;
     }
 
     /* Comment.PreprocFile */
 
     .c1 {
         color: color-mix(in hsl, var(--black1) 100%, black 40%);
-        font-style: italic
+        font-style: italic;
     }
 
     /* Comment.Single */
 
     .cs {
         color: color-mix(in hsl, var(--black1) 100%, black 40%);
-        font-style: italic
+        font-style: italic;
     }
 
     /* Comment.Special */
 
     .gd {
         color: color-mix(in hsl, var(--black1) 100%, black 40%);
-        font-style: italic
+        font-style: italic;
     }
 
     /* Generic.Deleted */
 
     .ge {
         /*color: #839496;*/
-        font-style: italic
+        font-style: italic;
     }
 
     /* Generic.Emph */
@@ -141,7 +141,7 @@
     .ges {
         /*color: #839496;*/
         font-weight: bold;
-        font-style: italic
+        font-style: italic;
     }
 
     /* Generic.EmphStrong */
@@ -154,7 +154,7 @@
 
     .gh {
         color: var(--color-command-error);
-        font-weight: bold
+        font-weight: bold;
     }
 
     /* Generic.Heading */
@@ -173,21 +173,21 @@
 
     .gp {
         /*color: #268bd2;*/
-        font-weight: bold
+        font-weight: bold;
     }
 
     /* Generic.Prompt */
 
     .gs {
         color: var(--color-prompt);
-        font-weight: bold
+        font-weight: bold;
     }
 
     /* Generic.Strong */
 
     .gu {
         /*color: #839496;*/
-        text-decoration: underline
+        text-decoration: underline;
     }
 
     /* Generic.Subheading */
@@ -415,13 +415,13 @@
     /* Literal.String.Doc */
 
     .s2 {
-        color: var(--color-yellow1)
+        color: var(--color-yellow1);
     }
 
     /* Literal.String.Double */
 
     .se {
-        color: var(--color-yellow1)
+        color: var(--color-yellow1);
     }
 
     /* Literal.String.Escape */
@@ -502,4 +502,3 @@
         /*color: #2aa198*/
     }
 }
-
